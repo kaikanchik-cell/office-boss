@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-11-27T21:50:00+05:00",
-  "date": "27.11.2026",
+  "updatedAt": "2026-12-20T11:00:00+05:00",
+  "date": "20.12.2026",
   "meeting": "auto",
   "bots": {
     "BOSS": {
@@ -8,21 +8,20 @@
       "note": "В кабинете"
     },
     "Сделки": {
-      "state": "reporting_to_boss",
-      "carry": "folder",
-      "note": "Доклад"
+      "state": "reading_book",
+      "note": "Читает"
     },
     "Путешествия": {
-      "state": "busy",
-      "note": "В работе"
+      "state": "reading_book",
+      "note": "Читает"
     },
     "Жалобы ДЦ": {
       "state": "reporting_to_boss",
       "note": "Доклад"
     },
     "Дентал Центр": {
-      "state": "busy",
-      "note": "В работе"
+      "state": "reading_book",
+      "note": "Читает"
     },
     "Портфель": {
       "state": "reading_book",
